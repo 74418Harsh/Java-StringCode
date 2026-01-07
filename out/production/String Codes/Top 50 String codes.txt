@@ -1,0 +1,122 @@
+🔹 Basic Level
+
+Find length of a string (without using .length())
+
+Reverse a string                    :Done
+
+Check if a string is palindrome     :Done
+
+Count vowels and consonants         :Done
+
+Count spaces, digits, and special characters
+
+Convert lowercase to uppercase and vice versa   :Done
+
+Compare two strings without using .equals()         :Done
+
+Concatenate two strings manually
+
+Copy one string to another
+
+Find ASCII value of each character
+
+============================================================================================================================================================================================
+
+🔹 Intermediate Level
+
+Count frequency of each character                   :Done
+
+Remove all spaces from a string
+
+Remove vowels from a string
+
+Replace all spaces with ‘_’
+
+Count occurrences of a particular character
+
+Find first non-repeated character
+
+Find first repeated character
+
+Remove duplicates from string
+
+Check if two strings are anagrams
+
+Sort characters in a string alphabetically
+
+============================================================================================================================================================================================
+
+
+🔹 Word-Level Operations
+
+Count words in a string
+
+count occurrence of a substring
+
+Reverse each word in a string
+
+Reverse the order of words
+
+Capitalize first letter of each word
+
+Find the longest word in a string
+
+Find the shortest word in a string
+
+Count frequency of each word
+
+Remove duplicate words
+
+Check if two sentences are equal ignoring case
+
+Replace a specific word with another
+
+============================================================================================================================================================================================
+
+
+🔹 Computation / Logical
+
+Check if string contains only digits
+
+Check if string is binary (only 0 and 1)
+
+Find substring of given string
+
+Check if a string is a rotation of another
+
+Check if one string is substring of another (without using built-in)
+
+Find all permutations of a string
+
+Find all substrings of a string
+
+Check if two strings are pangrams
+
+Find the maximum occurring character
+
+Remove given character from string
+
+============================================================================================================================================================================================
+
+
+🔹 Advanced / Conceptual
+
+Check if a string has balanced parentheses
+
+Remove brackets from expression
+
+Find common characters between two strings
+
+Count number of uppercase and lowercase letters
+
+Print characters and their frequencies in order
+
+Find duplicate characters
+
+Find smallest and largest word in a string
+
+Swap first and last character of each word
+
+Replace vowels with next alphabet
+
+Check if two strings are mirror of each other
